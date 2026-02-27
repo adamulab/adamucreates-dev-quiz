@@ -1,3 +1,4 @@
+// Game State
 let currentQuestions = [];
 let currentQuestionIndex = 0;
 let score = 0;
@@ -64,7 +65,7 @@ document.querySelectorAll(".category-tag").forEach((tag) => {
   });
 });
 
-// Sound Effects (using Web Audio API for better performance)
+// Sound Effects using Web Audio API
 const audioContext = new (window.AudioContext || window.webkitAudioContext)();
 
 function playSound(type) {
@@ -75,8 +76,8 @@ function playSound(type) {
   gainNode.connect(audioContext.destination);
 
   if (type === "correct") {
-    oscillator.frequency.setValueAtTime(523.25, audioContext.currentTime); // C5
-    oscillator.frequency.setValueAtTime(659.25, audioContext.currentTime + 0.1); // E5
+    oscillator.frequency.setValueAtTime(523.25, audioContext.currentTime);
+    oscillator.frequency.setValueAtTime(659.25, audioContext.currentTime + 0.1);
     gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
     gainNode.gain.exponentialRampToValueAtTime(
       0.01,
@@ -401,10 +402,10 @@ function loadLeaderboard() {
             : "other";
 
     item.innerHTML = `
-                    <div class="leaderboard-rank ${rankClass}">${index + 1}</div>
-                    <div class="leaderboard-name">${entry.name}</div>
-                    <div class="leaderboard-score">${entry.score}</div>
-                `;
+            <div class="leaderboard-rank ${rankClass}">${index + 1}</div>
+            <div class="leaderboard-name">${entry.name}</div>
+            <div class="leaderboard-score">${entry.score}</div>
+        `;
 
     elements.leaderboardList.appendChild(item);
   });

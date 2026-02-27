@@ -1,5 +1,5 @@
 const questions = [
-  // HTML Questions
+  // HTML Questions (20)
   {
     question: "What does HTML stand for?",
     category: "html",
@@ -201,7 +201,7 @@ const questions = [
     ],
   },
 
-  // CSS Questions
+  // CSS Questions (25)
   {
     question: "What does CSS stand for?",
     category: "css",
@@ -443,46 +443,6 @@ const questions = [
     ],
   },
   {
-    question: "Which property controls content overflow?",
-    category: "css",
-    answers: [
-      { text: "overflow", correct: true },
-      { text: "content-overflow", correct: false },
-      { text: "scroll", correct: false },
-      { text: "hidden", correct: false },
-    ],
-  },
-  {
-    question: "Which property creates a border?",
-    category: "css",
-    answers: [
-      { text: "border", correct: true },
-      { text: "outline", correct: false },
-      { text: "border-style", correct: false },
-      { text: "border-width", correct: false },
-    ],
-  },
-  {
-    question: "Which property controls letter spacing?",
-    category: "css",
-    answers: [
-      { text: "letter-spacing", correct: true },
-      { text: "word-spacing", correct: false },
-      { text: "line-height", correct: false },
-      { text: "text-spacing", correct: false },
-    ],
-  },
-  {
-    question: "Which property controls word spacing?",
-    category: "css",
-    answers: [
-      { text: "word-spacing", correct: true },
-      { text: "letter-spacing", correct: false },
-      { text: "line-height", correct: false },
-      { text: "text-spacing", correct: false },
-    ],
-  },
-  {
     question: "What does the 'rem' unit stand for?",
     category: "css",
     answers: [
@@ -492,18 +452,8 @@ const questions = [
       { text: "Real em", correct: false },
     ],
   },
-  {
-    question: "Which selector targets elements by ID?",
-    category: "css",
-    answers: [
-      { text: "#id", correct: true },
-      { text: ".id", correct: false },
-      { text: "id", correct: false },
-      { text: "*id", correct: false },
-    ],
-  },
 
-  // JavaScript Questions
+  // JavaScript Questions (35)
   {
     question: "How do you include an external JS file?",
     category: "javascript",
@@ -705,16 +655,6 @@ const questions = [
     ],
   },
   {
-    question: "What is 2 - '2'?",
-    category: "javascript",
-    answers: [
-      { text: "0", correct: true },
-      { text: "'22'", correct: false },
-      { text: "NaN", correct: false },
-      { text: "undefined", correct: false },
-    ],
-  },
-  {
     question: "What is 2 === '2'?",
     category: "javascript",
     answers: [
@@ -755,7 +695,7 @@ const questions = [
     ],
   },
   {
-    question: "What does 'hoisting' refer to in JavaScript?",
+    question: "What is 'hoisting' in JavaScript?",
     category: "javascript",
     answers: [
       { text: "Moving declarations to top", correct: true },
@@ -765,7 +705,7 @@ const questions = [
     ],
   },
   {
-    question: "What is a Promise in JavaScript?",
+    question: "What is a Promise?",
     category: "javascript",
     answers: [
       { text: "An object representing future value", correct: true },
@@ -855,17 +795,7 @@ const questions = [
     ],
   },
   {
-    question: "What is the difference between let and const?",
-    category: "javascript",
-    answers: [
-      { text: "const cannot be reassigned", correct: true },
-      { text: "let is block scoped", correct: false },
-      { text: "const is function scoped", correct: false },
-      { text: "No difference", correct: false },
-    ],
-  },
-  {
-    question: "What is a closure in JavaScript?",
+    question: "What is a closure?",
     category: "javascript",
     answers: [
       { text: "Function with preserved scope", correct: true },
@@ -874,44 +804,568 @@ const questions = [
       { text: "A type of variable", correct: false },
     ],
   },
+
+  // Command Line Questions (25)
   {
-    question: "What does the 'this' keyword refer to?",
-    category: "javascript",
+    question: "What does the command `ls` do in Unix/Linux?",
+    category: "cli",
     answers: [
-      { text: "Context depends on invocation", correct: true },
-      { text: "Global object always", correct: false },
-      { text: "Current function", correct: false },
-      { text: "Parent object", correct: false },
+      { text: "Lists directory contents", correct: true },
+      { text: "Changes directory", correct: false },
+      { text: "Shows file size", correct: false },
+      { text: "Creates a new file", correct: false },
     ],
   },
   {
-    question: "What is event delegation?",
-    category: "javascript",
+    question: "Which command changes the current directory?",
+    category: "cli",
     answers: [
-      { text: "Parent handles child events", correct: true },
-      { text: "Multiple event listeners", correct: false },
-      { text: "Event bubbling prevention", correct: false },
-      { text: "Async event handling", correct: false },
+      { text: "cd", correct: true },
+      { text: "ls", correct: false },
+      { text: "pwd", correct: false },
+      { text: "dir", correct: false },
     ],
   },
   {
-    question: "What does preventDefault() do?",
-    category: "javascript",
+    question: "What does `pwd` stand for and do?",
+    category: "cli",
     answers: [
-      { text: "Stops default browser action", correct: true },
-      { text: "Prevents event bubbling", correct: false },
-      { text: "Stops script execution", correct: false },
-      { text: "Prevents form submission", correct: false },
+      { text: "Print Working Directory", correct: true },
+      { text: "Print Working Document", correct: false },
+      { text: "Process Working Directory", correct: false },
+      { text: "Program Working Directory", correct: false },
     ],
   },
   {
-    question: "What is the purpose of use strict?",
-    category: "javascript",
+    question: "Which command creates a new directory?",
+    category: "cli",
     answers: [
-      { text: "Enable strict mode", correct: true },
-      { text: "Optimize code", correct: false },
-      { text: "Enable ES6 features", correct: false },
-      { text: "Disable warnings", correct: false },
+      { text: "mkdir", correct: true },
+      { text: "mkfile", correct: false },
+      { text: "newdir", correct: false },
+      { text: "createdir", correct: false },
+    ],
+  },
+  {
+    question: "What does `touch filename.txt` do?",
+    category: "cli",
+    answers: [
+      { text: "Creates an empty file", correct: true },
+      { text: "Opens the file", correct: false },
+      { text: "Deletes the file", correct: false },
+      { text: "Copies the file", correct: false },
+    ],
+  },
+  {
+    question: "Which command removes a file?",
+    category: "cli",
+    answers: [
+      { text: "rm", correct: true },
+      { text: "del", correct: false },
+      { text: "remove", correct: false },
+      { text: "erase", correct: false },
+    ],
+  },
+  {
+    question: "How do you remove a directory and its contents recursively?",
+    category: "cli",
+    answers: [
+      { text: "rm -r directory", correct: true },
+      { text: "rm directory", correct: false },
+      { text: "rmdir directory", correct: false },
+      { text: "delete directory", correct: false },
+    ],
+  },
+  {
+    question: "What does `cat file.txt` do?",
+    category: "cli",
+    answers: [
+      { text: "Displays file contents", correct: true },
+      { text: "Creates a cat image", correct: false },
+      { text: "Concatenates files", correct: false },
+      { text: "Copies the file", correct: false },
+    ],
+  },
+  {
+    question: "Which command copies files or directories?",
+    category: "cli",
+    answers: [
+      { text: "cp", correct: true },
+      { text: "mv", correct: false },
+      { text: "copy", correct: false },
+      { text: "duplicate", correct: false },
+    ],
+  },
+  {
+    question: "Which command moves or renames files?",
+    category: "cli",
+    answers: [
+      { text: "mv", correct: true },
+      { text: "cp", correct: false },
+      { text: "move", correct: false },
+      { text: "rename", correct: false },
+    ],
+  },
+  {
+    question: "What does `grep` stand for?",
+    category: "cli",
+    answers: [
+      { text: "Global Regular Expression Print", correct: true },
+      { text: "Global Replace Expression Print", correct: false },
+      { text: "General Regular Expression Parser", correct: false },
+      { text: "Global Regular Expression Parser", correct: false },
+    ],
+  },
+  {
+    question: "Which command searches for text in files?",
+    category: "cli",
+    answers: [
+      { text: "grep", correct: true },
+      { text: "find", correct: false },
+      { text: "search", correct: false },
+      { text: "locate", correct: false },
+    ],
+  },
+  {
+    question: "What does `chmod +x script.sh` do?",
+    category: "cli",
+    answers: [
+      { text: "Makes the file executable", correct: true },
+      { text: "Changes file owner", correct: false },
+      { text: "Compresses the file", correct: false },
+      { text: "Copies the file", correct: false },
+    ],
+  },
+  {
+    question: "Which command displays running processes?",
+    category: "cli",
+    answers: [
+      { text: "ps", correct: true },
+      { text: "proc", correct: false },
+      { text: "top", correct: false },
+      { text: "list", correct: false },
+    ],
+  },
+  {
+    question: "What does `kill PID` do?",
+    category: "cli",
+    answers: [
+      { text: "Terminates a process", correct: true },
+      { text: "Deletes a file", correct: false },
+      { text: "Stops the computer", correct: false },
+      { text: "Removes a user", correct: false },
+    ],
+  },
+  {
+    question: "Which command shows disk usage?",
+    category: "cli",
+    answers: [
+      { text: "du", correct: true },
+      { text: "df", correct: false },
+      { text: "disk", correct: false },
+      { text: "size", correct: false },
+    ],
+  },
+  {
+    question: "What does `echo $PATH` display?",
+    category: "cli",
+    answers: [
+      { text: "Environment variable PATH", correct: true },
+      { text: "Current directory path", correct: false },
+      { text: "File path", correct: false },
+      { text: "Network path", correct: false },
+    ],
+  },
+  {
+    question: "Which command creates a symbolic link?",
+    category: "cli",
+    answers: [
+      { text: "ln -s", correct: true },
+      { text: "link", correct: false },
+      { text: "symlink", correct: false },
+      { text: "mklink", correct: false },
+    ],
+  },
+  {
+    question: "What does `tar -czvf archive.tar.gz files` do?",
+    category: "cli",
+    answers: [
+      { text: "Creates a compressed archive", correct: true },
+      { text: "Extracts an archive", correct: false },
+      { text: "Lists archive contents", correct: false },
+      { text: "Deletes files", correct: false },
+    ],
+  },
+  {
+    question: "Which command displays network configuration?",
+    category: "cli",
+    answers: [
+      { text: "ifconfig", correct: true },
+      { text: "netconfig", correct: false },
+      { text: "network", correct: false },
+      { text: "ipconfig", correct: false },
+    ],
+  },
+  {
+    question: "What does `sudo` stand for?",
+    category: "cli",
+    answers: [
+      { text: "Superuser Do", correct: true },
+      { text: "System User Do", correct: false },
+      { text: "Super User Directory Operation", correct: false },
+      { text: "System Universal Directory Operation", correct: false },
+    ],
+  },
+  {
+    question: "Which command shows command history?",
+    category: "cli",
+    answers: [
+      { text: "history", correct: true },
+      { text: "past", correct: false },
+      { text: "log", correct: false },
+      { text: "previous", correct: false },
+    ],
+  },
+  {
+    question: "What does `man command` do?",
+    category: "cli",
+    answers: [
+      { text: "Shows manual page for command", correct: true },
+      { text: "Runs command as manager", correct: false },
+      { text: "Manually executes command", correct: false },
+      { text: "Shows command manifest", correct: false },
+    ],
+  },
+  {
+    question: "Which command finds files by name?",
+    category: "cli",
+    answers: [
+      { text: "find", correct: true },
+      { text: "locate", correct: false },
+      { text: "search", correct: false },
+      { text: "where", correct: false },
+    ],
+  },
+  {
+    question: "What does `curl` do?",
+    category: "cli",
+    answers: [
+      { text: "Transfers data from/to a server", correct: true },
+      { text: "Curls text files", correct: false },
+      { text: "Creates URLs", correct: false },
+      { text: "Compresses URLs", correct: false },
+    ],
+  },
+  {
+    question: "Which command downloads files from the internet?",
+    category: "cli",
+    answers: [
+      { text: "wget", correct: true },
+      { text: "download", correct: false },
+      { text: "get", correct: false },
+      { text: "fetch", correct: false },
+    ],
+  },
+
+  // Git & GitHub Questions (30)
+  {
+    question: "What is Git?",
+    category: "git",
+    answers: [
+      { text: "A distributed version control system", correct: true },
+      { text: "A programming language", correct: false },
+      { text: "A web hosting service", correct: false },
+      { text: "A text editor", correct: false },
+    ],
+  },
+  {
+    question: "What is the purpose of `git init`?",
+    category: "git",
+    answers: [
+      { text: "Initialize a new Git repository", correct: true },
+      { text: "Install Git", correct: false },
+      { text: "Initialize GitHub account", correct: false },
+      { text: "Start Git server", correct: false },
+    ],
+  },
+  {
+    question: "Which command stages files for commit?",
+    category: "git",
+    answers: [
+      { text: "git add", correct: true },
+      { text: "git stage", correct: false },
+      { text: "git commit", correct: false },
+      { text: "git push", correct: false },
+    ],
+  },
+  {
+    question: "What does `git commit -m 'message'` do?",
+    category: "git",
+    answers: [
+      { text: "Saves staged changes with a message", correct: true },
+      { text: "Sends message to other developers", correct: false },
+      { text: "Adds a message to the repository", correct: false },
+      { text: "Commits without saving", correct: false },
+    ],
+  },
+  {
+    question: "Which command shows the working tree status?",
+    category: "git",
+    answers: [
+      { text: "git status", correct: true },
+      { text: "git check", correct: false },
+      { text: "git info", correct: false },
+      { text: "git show", correct: false },
+    ],
+  },
+  {
+    question: "What does `git push` do?",
+    category: "git",
+    answers: [
+      { text: "Uploads local commits to remote", correct: true },
+      { text: "Downloads from remote", correct: false },
+      { text: "Pushes files to staging", correct: false },
+      { text: "Forces commit", correct: false },
+    ],
+  },
+  {
+    question: "Which command downloads changes from remote?",
+    category: "git",
+    answers: [
+      { text: "git pull", correct: true },
+      { text: "git push", correct: false },
+      { text: "git fetch", correct: false },
+      { text: "git download", correct: false },
+    ],
+  },
+  {
+    question: "What is the purpose of `git clone`?",
+    category: "git",
+    answers: [
+      { text: "Copies a remote repository locally", correct: true },
+      { text: "Creates a new branch", correct: false },
+      { text: "Duplicates a file", correct: false },
+      { text: "Clones the Git installation", correct: false },
+    ],
+  },
+  {
+    question: "Which command creates a new branch?",
+    category: "git",
+    answers: [
+      { text: "git branch branch-name", correct: true },
+      { text: "git create branch-name", correct: false },
+      { text: "git new branch-name", correct: false },
+      { text: "git checkout branch-name", correct: false },
+    ],
+  },
+  {
+    question: "How do you switch to a different branch?",
+    category: "git",
+    answers: [
+      { text: "git checkout branch-name", correct: true },
+      { text: "git switch branch-name", correct: false },
+      { text: "git change branch-name", correct: false },
+      { text: "git move branch-name", correct: false },
+    ],
+  },
+  {
+    question: "What does `git merge` do?",
+    category: "git",
+    answers: [
+      { text: "Joins two branches together", correct: true },
+      { text: "Deletes a branch", correct: false },
+      { text: "Creates a copy", correct: false },
+      { text: "Splits a branch", correct: false },
+    ],
+  },
+  {
+    question: "Which command shows commit history?",
+    category: "git",
+    answers: [
+      { text: "git log", correct: true },
+      { text: "git history", correct: false },
+      { text: "git commits", correct: false },
+      { text: "git show", correct: false },
+    ],
+  },
+  {
+    question: "What is a merge conflict?",
+    category: "git",
+    answers: [
+      { text: "When Git can't automatically merge changes", correct: true },
+      { text: "When two developers argue", correct: false },
+      { text: "When the server crashes", correct: false },
+      { text: "When a branch is deleted", correct: false },
+    ],
+  },
+  {
+    question: "Which command temporarily saves changes?",
+    category: "git",
+    answers: [
+      { text: "git stash", correct: true },
+      { text: "git save", correct: false },
+      { text: "git store", correct: false },
+      { text: "git temp", correct: false },
+    ],
+  },
+  {
+    question: "What does `git remote -v` show?",
+    category: "git",
+    answers: [
+      { text: "Remote repository URLs", correct: true },
+      { text: "Version of Git", correct: false },
+      { text: "Verbose log", correct: false },
+      { text: "Virtual branches", correct: false },
+    ],
+  },
+  {
+    question: "Which command undoes the last commit?",
+    category: "git",
+    answers: [
+      { text: "git reset --soft HEAD~1", correct: true },
+      { text: "git undo", correct: false },
+      { text: "git revert", correct: false },
+      { text: "git delete", correct: false },
+    ],
+  },
+  {
+    question: "What is GitHub?",
+    category: "git",
+    answers: [
+      { text: "A web-based Git repository hosting service", correct: true },
+      { text: "A Git command", correct: false },
+      { text: "A version of Git", correct: false },
+      { text: "A text editor", correct: false },
+    ],
+  },
+  {
+    question: "What is a Pull Request on GitHub?",
+    category: "git",
+    answers: [
+      { text: "A request to merge code into a branch", correct: true },
+      { text: "A request to download code", correct: false },
+      { text: "A bug report", correct: false },
+      { text: "A feature request", correct: false },
+    ],
+  },
+  {
+    question: "What is the default branch name in Git?",
+    category: "git",
+    answers: [
+      { text: "main or master", correct: true },
+      { text: "default", correct: false },
+      { text: "primary", correct: false },
+      { text: "trunk", correct: false },
+    ],
+  },
+  {
+    question: "Which command adds a remote repository?",
+    category: "git",
+    answers: [
+      { text: "git remote add origin URL", correct: true },
+      { text: "git add remote URL", correct: false },
+      { text: "git remote URL", correct: false },
+      { text: "git set remote URL", correct: false },
+    ],
+  },
+  {
+    question: "What does `git fetch` do?",
+    category: "git",
+    answers: [
+      { text: "Downloads objects from remote without merging", correct: true },
+      { text: "Downloads and merges immediately", correct: false },
+      { text: "Uploads to remote", correct: false },
+      { text: "Fetches file content only", correct: false },
+    ],
+  },
+  {
+    question: "What is a fork on GitHub?",
+    category: "git",
+    answers: [
+      { text: "A copy of someone else's repository", correct: true },
+      { text: "A Git command", correct: false },
+      { text: "A type of branch", correct: false },
+      { text: "A merge strategy", correct: false },
+    ],
+  },
+  {
+    question: "Which command shows differences between files?",
+    category: "git",
+    answers: [
+      { text: "git diff", correct: true },
+      { text: "git compare", correct: false },
+      { text: "git changes", correct: false },
+      { text: "git show", correct: false },
+    ],
+  },
+  {
+    question: "What does `git rm` do?",
+    category: "git",
+    answers: [
+      { text: "Removes files from working tree and index", correct: true },
+      { text: "Renames files", correct: false },
+      { text: "Remote management", correct: false },
+      { text: "Resets repository", correct: false },
+    ],
+  },
+  {
+    question: "What is the purpose of `.gitignore`?",
+    category: "git",
+    answers: [
+      { text: "Specifies files Git should ignore", correct: true },
+      { text: "Ignores Git commands", correct: false },
+      { text: "Hides the Git folder", correct: false },
+      { text: "Prevents commits", correct: false },
+    ],
+  },
+  {
+    question: "Which command creates and switches to a new branch?",
+    category: "git",
+    answers: [
+      { text: "git checkout -b branch-name", correct: true },
+      { text: "git branch -c branch-name", correct: false },
+      { text: "git new-branch branch-name", correct: false },
+      { text: "git switch -c branch-name", correct: false },
+    ],
+  },
+  {
+    question: "What does `git rebase` do?",
+    category: "git",
+    answers: [
+      { text: "Reapplies commits on top of another base tip", correct: true },
+      { text: "Resets the repository", correct: false },
+      { text: "Removes the last commit", correct: false },
+      { text: "Renames a branch", correct: false },
+    ],
+  },
+  {
+    question: "What is a GitHub Gist?",
+    category: "git",
+    answers: [
+      { text: "A way to share code snippets", correct: true },
+      { text: "A type of repository", correct: false },
+      { text: "A Git command", correct: false },
+      { text: "A bug tracking tool", correct: false },
+    ],
+  },
+  {
+    question: "Which command shows who modified each line?",
+    category: "git",
+    answers: [
+      { text: "git blame", correct: true },
+      { text: "git who", correct: false },
+      { text: "git author", correct: false },
+      { text: "git modify", correct: false },
+    ],
+  },
+  {
+    question: "What does `git tag` do?",
+    category: "git",
+    answers: [
+      { text: "Creates a reference to a specific commit", correct: true },
+      { text: "Labels a branch", correct: false },
+      { text: "Tags a user", correct: false },
+      { text: "Marks files for deletion", correct: false },
     ],
   },
 ];

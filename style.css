@@ -422,6 +422,7 @@ body {
   font-size: 0.85rem;
   font-weight: 600;
   margin-bottom: 20px;
+  text-transform: uppercase;
 }
 
 .question-text {
@@ -767,6 +768,15 @@ body {
   .stats-grid {
     grid-template-columns: 1fr;
   }
+
+  .category-tags {
+    gap: 8px;
+  }
+
+  .category-tag {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
 }
 
 /* Confetti Canvas */
@@ -780,19 +790,12 @@ body {
   z-index: 1000;
 }
 
-/* Loading Animation */
-.loading {
-  display: inline-block;
-  width: 20px;
-  height: 20px;
-  border: 3px solid rgba(255, 255, 255, 0.3);
-  border-radius: 50%;
-  border-top-color: white;
-  animation: spin 1s ease-in-out infinite;
-}
-
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
-  }
+/* Code styling in questions */
+code {
+  background: rgba(99, 102, 241, 0.2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.9em;
+  color: var(--accent);
 }
