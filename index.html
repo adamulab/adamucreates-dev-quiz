@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AdamuCreates Dev Quiz Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-animation"></div>
+    <div class="particles" id="particles"></div>
+    <canvas id="confetti-canvas"></canvas>
+
+    <div class="quiz-container">
+      <!-- SVG Definitions -->
+      <svg width="0" height="0">
+        <defs>
+          <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color: #6366f1; stop-opacity: 1" />
+            <stop offset="100%" style="stop-color: #ec4899; stop-opacity: 1" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <!-- Start Screen -->
+      <div id="start-screen" class="screen active">
+        <div class="game-header">
+          <img src="adamucreates.png" alt="mou" />
+          <h1 class="logo">AdamuCreates Dev Quiz</h1>
+          <p class="subtitle">Test your programming knowledge</p>
+        </div>
+
+        <div class="category-tags">
+          <div class="category-tag active" data-category="all">All Topics</div>
+          <div class="category-tag" data-category="html">HTML</div>
+          <div class="category-tag" data-category="css">CSS</div>
+          <div class="category-tag" data-category="javascript">JavaScript</div>
+        </div>
+
+        <div class="input-group">
+          <input
+            type="text"
+            id="player-name"
+            class="input-field"
+            placeholder="Enter your name"
+            maxlength="20"
+          />
+        </div>
+
+        <button id="start-btn" class="btn">Start Challenge</button>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div id="quiz-screen" class="screen">
+        <div class="timer-container">
+          <div class="timer-box">
+            <div class="timer-label">Overall Time</div>
+            <div class="timer-value" id="overall-time">30:00</div>
+          </div>
+          <div class="timer-box">
+            <div class="timer-label">Question Time</div>
+            <div class="timer-value" id="question-time">20</div>
+          </div>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-info">
+            <span id="question-counter">Question 1 of 30</span>
+            <span id="score-display">Score: 0</span>
+          </div>
+          <div class="progress-bar">
+            <div
+              class="progress-fill"
+              id="progress-fill"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+
+        <div class="question-card">
+          <div class="question-number" id="question-category">HTML</div>
+          <div class="question-text" id="question-text">
+            Loading question...
+          </div>
+        </div>
+
+        <div class="answers-grid" id="answers-grid">
+          <!-- Answers injected here -->
+        </div>
+
+        <button id="next-btn" class="next-btn">Next Question →</button>
+      </div>
+
+      <!-- Results Screen -->
+      <div id="results-screen" class="screen">
+        <div class="results-card">
+          <h2 class="logo" style="font-size: 2rem; margin-bottom: 10px">
+            Quiz Complete!
+          </h2>
+          <p class="score-label" id="player-display">Player: Anonymous</p>
+
+          <div class="score-circle">
+            <svg width="200" height="200">
+              <circle class="score-circle-bg" cx="100" cy="100" r="90"></circle>
+              <circle
+                class="score-circle-progress"
+                id="score-circle"
+                cx="100"
+                cy="100"
+                r="90"
+                stroke-dasharray="565.48"
+                stroke-dashoffset="565.48"
+              ></circle>
+            </svg>
+            <div class="score-text" id="final-score">0%</div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-value" id="correct-count">0</div>
+              <div class="stat-label">Correct</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" id="wrong-count">0</div>
+              <div class="stat-label">Wrong</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" id="time-bonus">0</div>
+              <div class="stat-label">Time Bonus</div>
+            </div>
+          </div>
+
+          <div class="leaderboard">
+            <h3 class="leaderboard-title">Top Performers</h3>
+            <div id="leaderboard-list">
+              <!-- Leaderboard items injected here -->
+            </div>
+          </div>
+
+          <button id="restart-btn" class="btn">Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sound Effects -->
+    <audio id="correct-sound" src="correct.mp3"></audio>
+    <audio id="wrong-sound" src="wrong.mp3"></audio>
+    <audio id="timer-sound" src="timer.mp3" loop></audio>
+    <!-- Ticking sound (looped) -->
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
